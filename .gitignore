@@ -1,0 +1,26 @@
+# Virtuell Pythonmiljö
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Databasfiler
+*.bak
+*.mdf
+*.ldf
+
+# Känsliga uppgifter
+.env
+.env.*
+secrets.json
+
+# VS Code
+.vscode/
+
+# Lärarens anslutningsfil
+Anslutning SQL.ipynb
